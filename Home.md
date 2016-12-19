@@ -26,8 +26,13 @@ Welcome to the CAFA3 wiki!
 * InterproScan data
     * location: /home/sukaew/CAFA3/interproscan_result/
 
-* InterproScan features data
+* InterproScan features data [interproscan www](http://www.ebi.ac.uk/Tools/pfa/iprscan/)
     * location: /home/sukaew/CAFA3/interproscan_result_features/
-        * some sequences might contain a lot of domains, but I extracted only the sub-sequences that can be linked to GO-id. The  
+        * Some sequences might contain a lot of domains, but I extracted only the sub-sequences that can be linked to GO-id. Sometimes, a few subsequences maybe contribute the GO-annotation. Many of analysis includes E-value as well.
+        * Note: not all sequences contain the patterns analysed by interproscan's tools. So 
+* string DB data (almost done ...)
+    * location: /home/sukaew/CAFA3/STRING_db_extract/
+        * Most target organisms are in STRING database. A few are not included but we will use the data from closely related organisms to represent the gene/protein association network. Suwisa extracted for all organisms included in STRING database except the ones we need to infer the associations. 
+        * The identifiers are unprotkb-id and one of the protein-pair is either or both in train or test data sets.
+        
 
-* string DB data (preparing the data is in progress...)
