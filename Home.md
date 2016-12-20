@@ -25,14 +25,21 @@ Welcome to the CAFA3 wiki!
 
 * InterproScan data
     * location: /home/sukaew/CAFA3/interproscan_result/
+        * The files are in XML format. This is the raw result from interproscan.) 
 
 * InterproScan features data [interproscan www](http://www.ebi.ac.uk/Tools/pfa/iprscan/)
     * location: /home/sukaew/CAFA3/interproscan_result_features/
-        * Some sequences might contain a lot of domains, but I extracted only the sub-sequences that can be linked to GO-id. Sometimes, a few subsequences maybe contribute the GO-annotation. Many of analysis includes E-value as well.
-        * Note: not all sequences contain the patterns analysed by interproscan's tools. So 
+        * There are two files, "*_noGO*" and "_GO*" with slightly different information. Some of the domains might be listed twice if there are multiple GO links. E-value, score and the locations are reported in both files. If some proteins contain no pattern/domains/etc...it might be missing from the file list completely.
+        * "_noGO*" contains all signatures and the entry for each of the analysis. This files do not contain GO:id.
+        * "*_GO*" contains only the domain with GO:id (from GO_db, metacyc, KEGG, etc.)
+
 * string DB data (almost done ...)
     * location: /home/sukaew/CAFA3/STRING_db_extract/
         * Most target organisms are in STRING database. A few are not included but we will use the data from closely related organisms to represent the gene/protein association network. Suwisa extracted for all organisms included in STRING database except the ones we need to infer the associations. 
-        * The identifiers are unprotkb-id and one of the protein-pair is either or both in train or test data sets.
+        * The identifiers are uniprotkb-id and one of the protein-pair is either or both in train or test data sets.
+
+* FunTaxis (to be processed ...)
+    * location: /home/sukaew/CAFA3/FunTaxIS/
+        * Current status: The taxonomy information is still on the class/order taxonomic level. I will process so that it represents the organisms we need to predict directly.
         
 
