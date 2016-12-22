@@ -11,7 +11,7 @@ Welcome to the CAFA3 wiki!
     * location: /home/sukaew/CAFA3/Swiss_Prot/Swissprot_evidence.tsv.gz 
         * This file contains the GO_id and GO-evidence type for each proteins.
 
-* BLASTP data, blasted against Swissprot DB using BLOSUM45 matrix and cut-off E-value of 0.001
+* BLASTP data, blasted against Swissprot DB using BLOSUM45 matrix and cut-off E-value of 0.001 (Note: most likely you do not need this data.)
     * location: /home/sukaew/CAFA3/blastp_result/ 
         * The files are in XML format. (Farrokh has a code working for CAFA2 that can extract top 50 hits.)
 
@@ -19,19 +19,19 @@ Welcome to the CAFA3 wiki!
     * location: /home/sukaew/CAFA3/blastp_result_features/ 
         * The files are in GZIP-tsv format. 
 
-* deltaBLAST data, blasted against CDD_delta DB using BLOSUM62 matrix and cut-off E-value of 0.001 (Currently, it matches CDD profile which Suwisa is not sure how to link them to GO-id yet. She will discuss with Martti and see what we can do.)
-    * location: /home/sukaew/CAFA3/deltablast_result/ 
-        * The files are in XML format. (Farrokh's code with minor modification for BLASTP data should possibly work for deltaBLAST too,)
-
-* InterproScan data
+* InterproScan data (Note: Most likely you do not need to use this data.)
     * location: /home/sukaew/CAFA3/interproscan_result/
         * The files are in XML format. This is the raw result from interproscan.) 
 
 * InterproScan features data [interproscan www](http://www.ebi.ac.uk/Tools/pfa/iprscan/)
     * location: /home/sukaew/CAFA3/interproscan_result_features/
         * There are two files, "*_noGO*" and "_GO*" with slightly different information. Some of the domains might be listed twice if there are multiple GO links. E-value, score and the locations are reported in both files. If some proteins contain no pattern/domains/etc...it might be missing from the file list completely.
-        * "_noGO*" contains all signatures and the entry for each of the analysis. This files do not contain GO:id.
+        * "*_noGO*" contains all signatures and the entry for each of the analysis. This files do not contain links to GO:id.
         * "*_GO*" contains only the domain with GO:id (from GO_db, metacyc, KEGG, etc.)
+
+* GPI anchoring (http://gpcr2.biocomp.unibo.it/gpipe/pred)
+    * location: /home/sukaew/CAFA3/predGPI/predGPI.tsv.gz
+        * There is only one file containing the data. The model requires sequences with at least 40 amino acids long so the result does not contain the short sequences.
 
 * string DB data (almost done ...)
     * location: /home/sukaew/CAFA3/STRING_db_extract/
@@ -42,4 +42,7 @@ Welcome to the CAFA3 wiki!
     * location: /home/sukaew/CAFA3/FunTaxIS/
         * Current status: The taxonomy information is still on the class/order taxonomic level. I will process so that it represents the organisms we need to predict directly.
         
+* deltaBLAST data, blasted against CDD_delta DB using BLOSUM62 matrix and cut-off E-value of 0.001 (to be processed ...)
+    * location: /home/sukaew/CAFA3/deltablast_result/ 
+        * The files are in XML format. (Farrokh's code with minor modification for BLASTP data should possibly work for deltaBLAST too,)
 
