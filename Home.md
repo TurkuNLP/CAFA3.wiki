@@ -46,3 +46,6 @@ Welcome to the CAFA3 wiki!
     * location: /home/sukaew/CAFA3/deltablast_result/ 
         * The files are in XML format. (Farrokh's code with minor modification for BLASTP data should possibly work for deltaBLAST too,)
 
+* [nucPred](http://www.sbc.su.se/~maccallr/nucpred/) 
+    * location: /home/sukaew/CAFA3/nucPred/nucPred.tsv.gz
+        * Proteins with longer than 4,000 amino acid sequence do not have prediction. 
