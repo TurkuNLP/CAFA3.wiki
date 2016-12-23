@@ -1,6 +1,10 @@
 Welcome to the CAFA3 wiki!
 
 ### Data
+
+* GO database
+    * You can access the database using password for EVEX database on EVEX machine.  
+
 * AAindex data
     * location: /home/sukaew/CAFA3/aaindex/aaindex_table.csv.
         * The first row is the amino acid and the first column of each row is the index accession number.
@@ -49,3 +53,4 @@ Welcome to the CAFA3 wiki!
 * [nucPred](http://www.sbc.su.se/~maccallr/nucpred/) 
     * location: /home/sukaew/CAFA3/nucPred/nucPred.tsv.gz
         * Proteins with longer than 4,000 amino acid sequence do not have prediction. 
+
