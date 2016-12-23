@@ -2,7 +2,7 @@ Welcome to the CAFA3 wiki!
 
 ### Data
 
-* GO database
+* GO database: [GO schema] (http://www.geneontology.org/page/lead-database-schema)
     * You can access the database using password for EVEX database on EVEX machine.  
 
 * AAindex data
