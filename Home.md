@@ -46,9 +46,11 @@ Welcome to the CAFA3 wiki!
     * location: /home/sukaew/CAFA3/FunTaxIS/
         * Current status: The taxonomy information is still on the class/order taxonomic level. I will process so that it represents the organisms we need to predict directly.
         
-* deltaBLAST data, blasted against CDD_delta DB using BLOSUM62 matrix and cut-off E-value of 0.001 (to be processed ...)
-    * location: /home/sukaew/CAFA3/deltablast_result/ 
-        * The files are in XML format. (Farrokh's code with minor modification for BLASTP data should possibly work for deltaBLAST too,)
+* deltaBLAST data, blasted against CDD_delta DB using BLOSUM62 matrix and cut-off E-value of 0.001
+    * location for original xml format: /home/sukaew/CAFA3/deltablast_result/ 
+        * The files are in XML format.
+    * location: /home/sukaew/CAFA3/deltablast_result_features/ 
+        * The format is the same as blastp features but instead of uniprotein-id, we have CDD:id instead. Unfortunately there is no exact mapping to GO:id for each CDD:id.
 
 * [nucPred](http://www.sbc.su.se/~maccallr/nucpred/) 
     * location: /home/sukaew/CAFA3/nucPred/nucPred.tsv.gz
