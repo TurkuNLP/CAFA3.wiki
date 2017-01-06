@@ -46,11 +46,13 @@ Welcome to the CAFA3 wiki!
         * The format is the same as blastp features but instead of uniprotein-id, we have CDD:id instead. Unfortunately there is no exact mapping to GO:id for each CDD:id.
 
 * InterproScan data (Note: Most likely you do not need to use this data.)
-    * location: /home/sukaew/CAFA3/interproscan_result/
+    * location for CAFA targets: /home/sukaew/CAFA3/interproscan_result/
+    * location for training data: /home/sukaew/CAFA3/temp_interproscan_result/
         * The files are in XML format. This is the raw result from interproscan.) 
 
-* InterproScan features data [interproscan www](http://www.ebi.ac.uk/Tools/pfa/iprscan/)
-    * location: /home/sukaew/CAFA3/interproscan_result_features/
+* InterproScan features data [interproscan](http://www.ebi.ac.uk/Tools/pfa/iprscan/)
+    * location for CAFA targets: /home/sukaew/CAFA3/interproscan_result_features/
+    * location for training data: /home/sukaew/CAFA3/temp_interproscan_result_features/
         * There are two files, "*_noGO*" and "_GO*" with slightly different information. Some of the domains might be listed twice if there are multiple GO links. E-value, score and the locations are reported in both files. If some proteins contain no pattern/domains/etc...it might be missing from the file list completely.
         * "*_noGO*" contains all signatures and the entry for each of the analysis. This files do not contain links to GO:id.
         * "*_GO*" contains only the domain with GO:id (from GO_db, metacyc, KEGG, etc.)
