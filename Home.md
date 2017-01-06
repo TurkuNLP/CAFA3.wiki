@@ -2,6 +2,10 @@ Welcome to the CAFA3 wiki!
 
 ### Data
 
+* Taxonomy information
+    * location: /home/sukaew/CAFA3/aaindex/Taxonomy/
+        * the whole lineage of both training and target organisms
+
 * GO database: [GO schema] (http://www.geneontology.org/page/lead-database-schema)
     * You can access the database using password for EVEX database on EVEX machine.  
 
