@@ -2,6 +2,9 @@ Welcome to the CAFA3 wiki!
 
 ### Data
 
+* Ensembl and Ensembl Genomes homology relationship
+
+
 * [FunTaxis] (http://www.medcomp.medicina.unipd.it/funtaxis/)
     * location: /home/sukaew/CAFA3/FunTaxIS/
         * There are only 33 organisms from CAFA3 targets that I can get info. Each row contains 1.) Taxonomy_id, 2.) number of annotated proteins, 3.) score determining whether the GO-id should be annotated for this organism in range of -1.0 to 1.0. The more positive, the more confidence that protein in that organism can be annotated with that particular GO-id. "None" score value refers to "dubious", whether the organism should contain this GO-id. 4.) GO-id  
@@ -24,12 +27,23 @@ Welcome to the CAFA3 wiki!
         * This file contains the GO_id and GO-evidence type for each proteins.
 
 * BLASTP data, blasted against Swissprot DB using BLOSUM45 matrix and cut-off E-value of 0.001 (Note: most likely you do not need this data.)
-    * location: /home/sukaew/CAFA3/blastp_result/ 
-        * The files are in XML format. (Farrokh has a code working for CAFA2 that can extract top 50 hits.)
+    * location for CAFA targets: /home/sukaew/CAFA3/blastp_result/ 
+    * location for training data: /home/sukaew/CAFA3/temp_blastp_result/ 
+        * The files are in XML format.
 
-* BLASTP features data, the extracts of XML original BLASTP results by Farrokh script (Currently, matched sequences identifiers are uniprot-acc, we will modify so the matches are identified with uniprotkb-id, instead of uniprot-acc.)
-    * location: /home/sukaew/CAFA3/blastp_result_features/ 
+* BLASTP features data, the extracts of XML original BLASTP results by Farrokh script 
+    * location for CAFA targets: /home/sukaew/CAFA3/blastp_result_features/ 
+    * location for training data: /home/sukaew/CAFA3/temp_blastp_result_features/ 
         * The files are in GZIP-tsv format. 
+        
+* deltaBLAST data, blasted against CDD_delta DB using BLOSUM62 matrix and cut-off E-value of 0.001
+    * location for original xml format: /home/sukaew/CAFA3/deltablast_result/ 
+        * The files are in XML format.
+
+* deltaBLAST features data, the extracts of XML original deltaBLAST results by Farrokh script 
+    * location for CAFA targets: /home/sukaew/CAFA3/deltablast_result_features/ 
+    * location for training data: /home/sukaew/CAFA3/deltablast_result_features/ 
+        * The format is the same as blastp features but instead of uniprotein-id, we have CDD:id instead. Unfortunately there is no exact mapping to GO:id for each CDD:id.
 
 * InterproScan data (Note: Most likely you do not need to use this data.)
     * location: /home/sukaew/CAFA3/interproscan_result/
@@ -49,12 +63,6 @@ Welcome to the CAFA3 wiki!
     * location: /home/sukaew/CAFA3/STRING_db_extract/
         * Most target organisms are in STRING database. A few are not included but we will use the data from closely related organisms to represent the gene/protein association network. Suwisa extracted for all organisms included in STRING database except the ones we need to infer the associations. 
         * The identifiers are uniprotkb-id and one of the protein-pair is either or both in train or test data sets.
-        
-* deltaBLAST data, blasted against CDD_delta DB using BLOSUM62 matrix and cut-off E-value of 0.001
-    * location for original xml format: /home/sukaew/CAFA3/deltablast_result/ 
-        * The files are in XML format.
-    * location: /home/sukaew/CAFA3/deltablast_result_features/ 
-        * The format is the same as blastp features but instead of uniprotein-id, we have CDD:id instead. Unfortunately there is no exact mapping to GO:id for each CDD:id.
 
 * [nucPred](http://www.sbc.su.se/~maccallr/nucpred/) 
     * location: /home/sukaew/CAFA3/nucPred/nucPred.tsv.gz
