@@ -1,6 +1,17 @@
 Welcome to the CAFA3 wiki!
 
 ### Data
+* [nucPred](http://www.sbc.su.se/~maccallr/nucpred/) 
+    * location for CAFA targets: /home/sukaew/CAFA3/nucPred/CAFA3_nucPred.tsv.gz
+    * location for training data: /home/sukaew/CAFA3/nucPred/training_nucPred.tsv.gz
+        * Proteins with longer than 4,000 amino acid sequence do not have prediction. 
+
+
+* [GPI anchoring](http://gpcr2.biocomp.unibo.it/gpipe/pred)
+    * location for CAFA3 targets: /home/sukaew/CAFA3/predGPI/CAFA3_predGPI.tsv.gz
+    * location for training data: /home/sukaew/CAFA3/predGPI/training_predGPI.tsv.gz
+        * There is only one file containing the data. The model requires sequences with at least 40 amino acids long so the result does not contain the short sequences.
+
 
 * Ensembl and Ensembl Genomes homology relationship
 
@@ -57,16 +68,8 @@ Welcome to the CAFA3 wiki!
         * "*_noGO*" contains all signatures and the entry for each of the analysis. This files do not contain links to GO:id.
         * "*_GO*" contains only the domain with GO:id (from GO_db, metacyc, KEGG, etc.)
 
-* GPI anchoring (http://gpcr2.biocomp.unibo.it/gpipe/pred)
-    * location: /home/sukaew/CAFA3/predGPI/predGPI.tsv.gz
-        * There is only one file containing the data. The model requires sequences with at least 40 amino acids long so the result does not contain the short sequences.
-
 * string DB data (almost done ...)
     * location: /home/sukaew/CAFA3/STRING_db_extract/
         * Most target organisms are in STRING database. A few are not included but we will use the data from closely related organisms to represent the gene/protein association network. Suwisa extracted for all organisms included in STRING database except the ones we need to infer the associations. 
         * The identifiers are uniprotkb-id and one of the protein-pair is either or both in train or test data sets.
-
-* [nucPred](http://www.sbc.su.se/~maccallr/nucpred/) 
-    * location: /home/sukaew/CAFA3/nucPred/nucPred.tsv.gz
-        * Proteins with longer than 4,000 amino acid sequence do not have prediction. 
 
