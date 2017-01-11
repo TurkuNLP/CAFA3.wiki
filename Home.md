@@ -23,6 +23,7 @@ Welcome to the CAFA3 wiki!
     * location for CAFA targets: /home/sukaew/CAFA3/FunTaxIS/CAFA3_FunTaxIS.tsv.gz
     * location for training: /home/sukaew/CAFA3/FunTaxIS/training_FunTaxIS.tsv.gz
         * Each row contains 1.) Taxonomy_id, 2.) number of experimental proteins, 3.) score determining whether the GO-id should be annotated for this organism in range of -1.0 to 1.0. The more positive, the more confidence that protein in that organism can be annotated with that particular GO-id. "None" score value refers to "dubious", whether the organism should contain this GO-id. 4.) corresponding GO-id  
+        * Unfortunately, there are organisms that do not have information on the sets of allowed GO:id, mostly viruses.
 
 * Taxonomy information
     * location: /home/sukaew/CAFA3/aaindex/Taxonomy/
