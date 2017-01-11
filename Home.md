@@ -14,15 +14,15 @@ Welcome to the CAFA3 wiki!
     * location for training data: /home/sukaew/CAFA3/nucPred/training_nucPred.tsv.gz
         * Proteins with longer than 4,000 amino acid sequence do not have prediction. 
 
-
 * [GPI anchoring](http://gpcr2.biocomp.unibo.it/gpipe/pred)
     * location for CAFA3 targets: /home/sukaew/CAFA3/predGPI/CAFA3_predGPI.tsv.gz
     * location for training data: /home/sukaew/CAFA3/predGPI/training_predGPI.tsv.gz
         * There is only one file containing the data. The model requires sequences with at least 40 amino acids long so the result does not contain the short sequences.
 
 * [FunTaxis] (http://www.medcomp.medicina.unipd.it/funtaxis/)
-    * location: /home/sukaew/CAFA3/FunTaxIS/
-        * There are only 33 organisms from CAFA3 targets that I can get info. Each row contains 1.) Taxonomy_id, 2.) number of annotated proteins, 3.) score determining whether the GO-id should be annotated for this organism in range of -1.0 to 1.0. The more positive, the more confidence that protein in that organism can be annotated with that particular GO-id. "None" score value refers to "dubious", whether the organism should contain this GO-id. 4.) GO-id  
+    * location for CAFA targets: /home/sukaew/CAFA3/FunTaxIS/CAFA3_FunTaxIS.tsv.gz
+    * location for training: /home/sukaew/CAFA3/FunTaxIS/training_FunTaxIS.tsv.gz
+        * Each row contains 1.) Taxonomy_id, 2.) number of experimental proteins, 3.) score determining whether the GO-id should be annotated for this organism in range of -1.0 to 1.0. The more positive, the more confidence that protein in that organism can be annotated with that particular GO-id. "None" score value refers to "dubious", whether the organism should contain this GO-id. 4.) corresponding GO-id  
 
 * Taxonomy information
     * location: /home/sukaew/CAFA3/aaindex/Taxonomy/
