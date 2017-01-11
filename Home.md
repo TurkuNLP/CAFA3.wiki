@@ -1,6 +1,14 @@
 Welcome to the CAFA3 wiki!
 
 ### Data
+
+* Ensembl and Ensembl Genomes homology relationship
+    * location: /home/sukaew/CAFA3/Ensembl_Egenomes/
+    * CAFA targets: cafa_egenomes_homology_protein.tsv.gz, cafa_ensembl_homology_protein.tsv.gz
+    * training data: training_egenomes_homology_protein.tsv.gz, training_ensembl_homology_protein.tsv.gz
+        * Homology relationship comes from Ensembl and Ensembl Genomes databases. GO-ontology transfer of functions from BLAST result based on BLAST result should be determined by the type of homology between two sequences. 
+        * Types: ortholog_one2one, ortholog_one2many, ortholog_many2many, within_species_paralog, other_paralog, gene_split, between_species_paralog, alt_allele, homoeolog_one2one, homoeolog_one2many, homoeolog_many2many
+
 * [nucPred](http://www.sbc.su.se/~maccallr/nucpred/) 
     * location for CAFA targets: /home/sukaew/CAFA3/nucPred/CAFA3_nucPred.tsv.gz
     * location for training data: /home/sukaew/CAFA3/nucPred/training_nucPred.tsv.gz
@@ -11,10 +19,6 @@ Welcome to the CAFA3 wiki!
     * location for CAFA3 targets: /home/sukaew/CAFA3/predGPI/CAFA3_predGPI.tsv.gz
     * location for training data: /home/sukaew/CAFA3/predGPI/training_predGPI.tsv.gz
         * There is only one file containing the data. The model requires sequences with at least 40 amino acids long so the result does not contain the short sequences.
-
-
-* Ensembl and Ensembl Genomes homology relationship
-
 
 * [FunTaxis] (http://www.medcomp.medicina.unipd.it/funtaxis/)
     * location: /home/sukaew/CAFA3/FunTaxIS/
