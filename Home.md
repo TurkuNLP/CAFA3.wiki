@@ -22,8 +22,11 @@ Welcome to the CAFA3 wiki!
 * [FunTaxis] (http://www.medcomp.medicina.unipd.it/funtaxis/)
     * location for CAFA targets: /home/sukaew/CAFA3/FunTaxIS/CAFA3_FunTaxIS.tsv.gz
     * location for training: /home/sukaew/CAFA3/FunTaxIS/training_FunTaxIS.tsv.gz
-        * Each row contains 1.) Taxonomy_id, 2.) number of experimental proteins, 3.) score determining whether the GO-id should be annotated for this organism in range of -1.0 to 1.0. The more positive, the more confidence that protein in that organism can be annotated with that particular GO-id. "None" score value refers to "dubious", whether the organism should contain this GO-id. 4.) corresponding GO-id  
-        * Unfortunately, there are organisms that do not have information on the sets of allowed GO:id, mostly viruses.
+    * location for mapping CAFA targets: /home/sukaew/CAFA3/FunTaxIS/map_cafa2target_organism.tsv.gz
+    * location for mapping training: /home/sukaew/CAFA3/FunTaxIS/map_training_organism.tsv.gz
+        * Each row contains 1.) Taxonomy_id, 2.) number of experimental proteins, 3.) score determining whether the GO-id should be annotated for this organism in range of -1.0 to 1.0. The more positive, the more confidence that protein in that organism can be annotated with that particular GO-id. "None" score value refers to "dubious", whether the organism should contain this GO-id. 4.) corresponding GO-id
+        * what you need to do is to link the mapping file which contains uniprotkb-id and ncbitax_id to the Funtaxis file which contain the information stated above.  
+        * Unfortunately, there are organisms that do not have information on the sets of allowed GO:id, mostly viruses. And each organism can have different sets of allowed GO:id depending on their parent taxonomy.
 
 * Taxonomy information
     * location: /home/sukaew/CAFA3/aaindex/Taxonomy/
