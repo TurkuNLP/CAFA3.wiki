@@ -2,6 +2,13 @@ Welcome to the CAFA3 wiki!
 
 ### Data
 
+
+* BLAST based on CAFA2 parameters setting
+    * location for training: /home/sukaew/CAFA3/CAFA2/CAFA3_features/
+    * location for CAFA targets: /home/sukaew/CAFA3/CAFA2/training_features/
+        * default parameters for BLOSUM62
+        * different from CAFA2 submission in terms of DB usage (our Swissprot training data instead of NR database), and not limit to top 50 matched sequences.
+
 * Ensembl and Ensembl Genomes homology relationship
     * location: /home/sukaew/CAFA3/Ensembl_Egenomes/
     * CAFA targets: cafa_egenomes_homology_protein.tsv.gz, cafa_ensembl_homology_protein.tsv.gz
