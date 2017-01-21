@@ -1,7 +1,10 @@
 Welcome to the CAFA3 wiki!
 
 ### Data
-
+* N-terminal acetylation on Eukaryotes [NetAcet](http://www.cbs.dtu.dk/services/NetAcet/)
+    * location for training: /home/sukaew/CAFA3/NetAcet/Swissprot_sequence_NetAcet_extract.tsv.gz
+    * location for CAFA targets: /home/sukaew/CAFA3/NetAcet/CAFA3_sequence_NetAcet_extract.tsv.gz
+        * This prediction is limited to only eukaryotic sequence with the length ranging from 40-4000 amino acids and contain Ala, Gly, Ser or Thr at positions 1-3.
 
 * BLAST based on CAFA2 parameters setting
     * location for training: /home/sukaew/CAFA3/CAFA2/CAFA3_features/
